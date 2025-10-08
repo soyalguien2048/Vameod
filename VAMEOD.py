@@ -103,4 +103,9 @@ while corriendo:
 
     pygame.display.flip()
 
+<<<<<<< HEAD
 pygame.quit()
+=======
+pygame.quit()
+#prueba de github desde el celu 
+>>>>>>> 241c7f2e1f168a0004c9cdd03e5a095b65cb1624
